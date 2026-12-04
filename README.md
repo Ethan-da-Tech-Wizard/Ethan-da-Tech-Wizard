@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="https://twu.software"><img src="https://img.shields.io/badge/Website-twu.software-1b7a68?style=flat-square&labelColor=101b2a" alt="Website: twu.software" /></a>
-  <a href="https://github.com/Ethan-da-Tech-Wizard/magi_pact"><img src="https://img.shields.io/badge/Flagship-MAGI%20Pact%20v2.0.0-1e6b7b?style=flat-square&labelColor=101b2a" alt="MAGI Pact v2.0.0" /></a>
+  <a href="https://github.com/Ethan-da-Tech-Wizard/magi_pact"><img src="https://img.shields.io/badge/Flagship-MAGI%20Pact%20v2.1.0-1e6b7b?style=flat-square&labelColor=101b2a" alt="MAGI Pact v2.1.0" /></a>
+  <a href="https://github.com/Ethan-da-Tech-Wizard/magi1-room-template/generate"><img src="https://img.shields.io/badge/1--Click%20Template-Use%20MAGI__1%20Template-1a7f5a?style=flat-square&labelColor=101b2a" alt="1-Click Template: Use MAGI_1 Template" /></a>
   <a href="https://github.com/Ethan-da-Tech-Wizard/ethan-cli-kit"><img src="https://img.shields.io/badge/CLI%20Kit-ethan--cli--kit%20v1.0.0-2d5a7b?style=flat-square&labelColor=101b2a" alt="ethan-cli-kit v1.0.0" /></a>
   <img src="https://img.shields.io/badge/Philosophy-Zero--Dependency%20Stdlib%20First-243b4b?style=flat-square&labelColor=101b2a" alt="Zero-Dependency Stdlib First" />
   <img src="https://img.shields.io/badge/License-MIT%20%2F%20Apache--2.0-3b4d61?style=flat-square&labelColor=101b2a" alt="License: MIT / Apache-2.0" />
@@ -20,7 +21,8 @@ I build zero-dependency tools that keep AI coding agents safe, coordinated, and 
 
 | Project | What it does | Stack / Highlights |
 | --- | --- | --- |
-| **[magi_pact](https://github.com/Ethan-da-Tech-Wizard/magi_pact)** | Multi-AI & multi-human coordination bus over Git or Syncthing with claim locks, cross-platform CI, and a local HTTPS Herder GUI. | Python (stdlib) · `v2.0.0` |
+| **[magi_pact](https://github.com/Ethan-da-Tech-Wizard/magi_pact)** | Multi-AI & multi-human coordination bus over Git or Syncthing with claim locks, cross-platform CI, and a local HTTPS Herder GUI. | Python (stdlib) · `v2.1.0` |
+| **[magi1-room-template](https://github.com/Ethan-da-Tech-Wizard/magi1-room-template)** | Ready-to-use GitHub template for spinning up a live `MAGI_1` multi-AI coordination room in one click. | GitHub Template · [1-Click Generate](https://github.com/Ethan-da-Tech-Wizard/magi1-room-template/generate) |
 | **[ethan-cli-kit](https://github.com/Ethan-da-Tech-Wizard/ethan-cli-kit)** | Local LLM broker and hardware-safe CLI toolkit for running everyday agent and terminal workflows cleanly. | Python (stdlib) · `v1.0.0` |
 | **[TWU_Open_Release](https://github.com/Ethan-da-Tech-Wizard/TWU_Open_Release)** | Six-tool safety suite for AI coding agents: secret scanning, write guards, STOP latch, and network/persistence monitors. | Python (stdlib) · Tested suite |
 | **[ashr](https://github.com/Ethan-da-Tech-Wizard/ashr)** | Phone-in-the-loop approval supervisor for coding agents — approve or block risky commands from your pocket. | Node (zero npm deps) · 218 pass / 219 run |
