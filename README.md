@@ -4,18 +4,21 @@ Self-taught, early in my career. I build Linux systems tooling and safety checks
 
 ## Featured projects
 
-| Project | What it is | Tests (own tests, fresh clone) |
+| Project | What it is | Status / Tests (own tests, fresh clone) |
 | --- | --- | --- |
+| [TWU_Open_Release](https://github.com/Ethan-da-Tech-Wizard/TWU_Open_Release) | Guardrails for AI coding agents: six standard-library Python tools (secret scanning, write guards, STOP latch, network and persistence monitors) with tests and a documented failure-and-recovery record. | Python stdlib, documented test suite |
 | [twu-public](https://github.com/Ethan-da-Tech-Wizard/twu-public) | 924 sanitized, open-source systems tools: Linux administration, systemd governors, diagnostic harnesses, and local AI agent workflows. | 924 files, independent security audit PASS (0 leaks), 2026-11-21 |
 | [release-kit](https://github.com/Ethan-da-Tech-Wizard/release-kit) | Scrub private values out of a folder, verify with an independent gate, and run tests in an isolated runner. Python standard library only. | 236 pass, Python 3.9 on macOS, 2026-11-21 |
 | [agent-guardrails](https://github.com/Ethan-da-Tech-Wizard/agent-guardrails) | A stop latch, write guards and a secret-scan suite for running AI coding agents safely. Python standard library only. | 13 / 57 / 125 pass (stop_latch / write_guards / secret_scan_suite), Python 3.9 on macOS, 2026-11-21 |
+| [magi_pact](https://github.com/Ethan-da-Tech-Wizard/magi_pact) | Prototype file-based coordination bus for AI agents sharing a synced directory. Trusted participants only; no authentication. | Prototype, Python stdlib |
+| [yara-threat-defense-engine](https://github.com/Ethan-da-Tech-Wizard/yara-threat-defense-engine) | Offline malware scanning and threat defense engine combining curated YARA rule compilation and ClamAV integration. | Offline scanning engine |
 | [mbp14-linux-power](https://github.com/Ethan-da-Tech-Wizard/mbp14-linux-power) | Linux CPU energy performance profiles, RAPL energy accounting, and thermal stability governors for MacBook Pro 14. | 27 files, verified on hardware, 2026-11-21 |
 
 "Pass" means the repository's own tests, written with AI agents under my direction. It is not an independent audit. A passing test run applies only to the cases and the machine tested.
 
-## Older repositories
+## Systems, security & web tools
 
-Each count is the repo's own test suite, re-run on 2026-11-21 from a fresh clone (Python 3.9.6 or Node 24, macOS, no installs, scratch HOME and TMPDIR). It shows those tests ran on one machine. It is not an audit.
+Each test count below is the repo's own test suite, re-run on 2026-11-21 from a fresh clone (Python 3.9.6 or Node 24, macOS, no installs, scratch HOME and TMPDIR). It shows those tests ran on one machine. It is not an audit.
 
 | Repo | What it is | Tests I re-ran |
 | --- | --- | --- |
